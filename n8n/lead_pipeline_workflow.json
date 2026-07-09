@@ -1,0 +1,96 @@
+{
+  "name": "B2B Lead Scoring Pipeline",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 6
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger",
+      "name": "Every 6 Hours",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:5001/api/run-pipeline",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"with_rationale\": true\n}",
+        "options": {
+          "timeout": 60000
+        }
+      },
+      "id": "run-pipeline",
+      "name": "Run Lead Scoring Pipeline",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "leftValue": "={{$json.matches_scored}}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
+            }
+          ],
+          "combinator": "and"
+        }
+      },
+      "id": "check-results",
+      "name": "New Matches Found?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [680, 300]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "http://localhost:5001/api/leaderboard",
+        "options": {}
+      },
+      "id": "fetch-leaderboard",
+      "name": "Fetch Updated Leaderboard",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [900, 220]
+    }
+  ],
+  "connections": {
+    "Every 6 Hours": {
+      "main": [[{ "node": "Run Lead Scoring Pipeline", "type": "main", "index": 0 }]]
+    },
+    "Run Lead Scoring Pipeline": {
+      "main": [[{ "node": "New Matches Found?", "type": "main", "index": 0 }]]
+    },
+    "New Matches Found?": {
+      "main": [
+        [{ "node": "Fetch Updated Leaderboard", "type": "main", "index": 0 }],
+        []
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

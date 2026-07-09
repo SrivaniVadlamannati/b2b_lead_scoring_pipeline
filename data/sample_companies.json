@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Northwind Analytics",
+    "domain": "northwindanalytics.com",
+    "industry": "SaaS",
+    "employee_count": 85,
+    "description": "Northwind Analytics builds self-serve BI tooling for mid-market retail and e-commerce teams, helping them track inventory and demand forecasting in real time.",
+    "tech_stack": "aws, react, segment",
+    "raw_profile": "northwind analytics self serve bi tooling retail ecommerce inventory demand forecasting aws react segment 85 employees",
+    "scraped_at": "2026-06-01T00:00:00"
+  },
+  {
+    "name": "Cascade Fintech",
+    "domain": "cascadefintech.com",
+    "industry": "Fintech",
+    "employee_count": 220,
+    "description": "Cascade Fintech provides embedded payments infrastructure and fraud detection for B2B marketplaces.",
+    "tech_stack": "stripe, aws, kubernetes",
+    "raw_profile": "cascade fintech embedded payments fraud detection b2b marketplaces stripe aws kubernetes 220 employees",
+    "scraped_at": "2026-06-01T00:00:00"
+  },
+  {
+    "name": "Vertex Health Systems",
+    "domain": "vertexhealthsystems.com",
+    "industry": "Healthcare",
+    "employee_count": 540,
+    "description": "Vertex Health Systems delivers care coordination software for regional hospital networks.",
+    "tech_stack": "salesforce, aws",
+    "raw_profile": "vertex health systems care coordination software regional hospital networks salesforce aws 540 employees",
+    "scraped_at": "2026-06-01T00:00:00"
+  },
+  {
+    "name": "Anchor Logistics Group",
+    "domain": "anchorlogisticsgroup.com",
+    "industry": "Logistics",
+    "employee_count": 310,
+    "description": "Anchor Logistics Group operates fleet routing and warehouse automation software for regional freight carriers.",
+    "tech_stack": "kubernetes, aws",
+    "raw_profile": "anchor logistics group fleet routing warehouse automation software regional freight carriers kubernetes aws 310 employees",
+    "scraped_at": "2026-06-01T00:00:00"
+  },
+  {
+    "name": "Silverline Manufacturing Co.",
+    "domain": "silverlinemfg.com",
+    "industry": "Manufacturing",
+    "employee_count": 150,
+    "description": "Silverline Manufacturing Co. produces industrial components and is modernizing its ERP and supply chain reporting stack.",
+    "tech_stack": "hubspot",
+    "raw_profile": "silverline manufacturing industrial components erp supply chain reporting hubspot 150 employees",
+    "scraped_at": "2026-06-01T00:00:00"
+  },
+  {
+    "name": "Redwood Commerce",
+    "domain": "redwoodcommerce.com",
+    "industry": "E-commerce",
+    "employee_count": 60,
+    "description": "Redwood Commerce runs a direct-to-consumer apparel brand looking to scale its customer data platform and personalization engine.",
+    "tech_stack": "shopify, segment, react",
+    "raw_profile": "redwood commerce direct to consumer apparel customer data platform personalization shopify segment react 60 employees",
+    "scraped_at": "2026-06-01T00:00:00"
+  },
+  {
+    "name": "Bright Path Partners",
+    "domain": "brightpathpartners.com",
+    "industry": "Professional Services",
+    "employee_count": 40,
+    "description": "Bright Path Partners is a boutique consulting firm advising mid-market companies on operational efficiency and process automation.",
+    "tech_stack": "hubspot, salesforce",
+    "raw_profile": "bright path partners boutique consulting operational efficiency process automation hubspot salesforce 40 employees",
+    "scraped_at": "2026-06-01T00:00:00"
+  },
+  {
+    "name": "Nimbus Cloud Systems",
+    "domain": "nimbuscloudsystems.com",
+    "industry": "SaaS",
+    "employee_count": 410,
+    "description": "Nimbus Cloud Systems offers infrastructure monitoring and observability tools for engineering teams running large-scale Kubernetes deployments.",
+    "tech_stack": "kubernetes, aws, react",
+    "raw_profile": "nimbus cloud systems infrastructure monitoring observability kubernetes engineering teams aws react 410 employees",
+    "scraped_at": "2026-06-01T00:00:00"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "service_name": "Data Warehouse Modernization",
+    "description": "Migrate legacy reporting and BI infrastructure onto a modern cloud data warehouse with automated pipelines and self-serve dashboards."
+  },
+  {
+    "service_name": "Fraud Detection & Risk Scoring",
+    "description": "Real-time transaction risk scoring and fraud detection models for payments and marketplace platforms."
+  },
+  {
+    "service_name": "Customer Data Platform Implementation",
+    "description": "Unify customer data across marketing, product, and support tools into a single customer data platform with personalization support."
+  },
+  {
+    "service_name": "ERP & Supply Chain Reporting",
+    "description": "Modernize ERP reporting, inventory tracking, and supply chain visibility for manufacturing and industrial operations."
+  },
+  {
+    "service_name": "Kubernetes Observability & Monitoring",
+    "description": "Infrastructure monitoring, logging, and observability tooling for engineering teams running large-scale Kubernetes deployments."
+  },
+  {
+    "service_name": "Process Automation Consulting",
+    "description": "Operational efficiency and workflow automation consulting for professional services and mid-market firms."
+  },
+  {
+    "service_name": "Care Coordination Software",
+    "description": "Care coordination and patient data workflow software for hospital networks and healthcare providers."
+  },
+  {
+    "service_name": "Fleet & Warehouse Automation",
+    "description": "Routing optimization and warehouse automation software for freight and logistics operators."
+  }
+]
